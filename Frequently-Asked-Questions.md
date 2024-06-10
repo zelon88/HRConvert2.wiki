@@ -6,7 +6,7 @@
 
 > Why should I convert files on my own server instead of using an online or cloud service provider?
 * Many users, including many organizations, are unwilling or unable to share their private files with 3rd party service providers for a variety of reasons.
-* bThe most common reasons to host your own conversion server include privacy, security, data sharing obligations, export control restrictions, legal obligations, or personal security considerations.
+* The most common reasons to host your own conversion server include privacy, security, data sharing obligations, export control restrictions, legal obligations, or personal security considerations.
 * The real question you should ask is; "Why would I want to share all my files with 3rd party service providers?"
 
 > Who uses HRConvert2?
