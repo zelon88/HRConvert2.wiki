@@ -24,7 +24,7 @@
 
 > Who develops / pays for HRConvert2 development?
 * Justin Grimes (@zelon88) develops HRConvert2 mostly in protest of commercial servitization, DRM, censorship, information siloing, and vendor-lock-in.
-* This will gladly accept your donations. Reach out to @zelon88 for more information.
+* Zelon88 will gladly accept your donations. Reach out to @zelon88 for more information.
 
 > Can I use HRConvert2 in a commercial setting?
 * Yes, when you publicly share the changes you've made.
